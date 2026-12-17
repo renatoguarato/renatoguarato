@@ -1,54 +1,49 @@
+<h1 align="center">Henrique Guarato</h1>
+<p align="center"><strong>AI Specialist &nbsp;·&nbsp; Software Architecture &nbsp;·&nbsp; Engineering Leadership</strong></p>
+<p align="center">Building reliable AI systems and scalable software for complex business environments.</p>
+<p align="center"><a href="https://github.com/renatoguarato?tab=repositories">Explore my repositories</a></p>
 
-# Henrique Guarato
+---
 
-**AI Specialist | Software Architect | Engineering Leader**
+## About me
 
-I build reliable AI systems, scalable software architectures
-and engineering solutions for complex business environments.
+I am an AI Specialist with 20+ years of experience in technology, combining hands-on software engineering, distributed systems architecture and engineering leadership.
 
-## About Me
+My background spans financial services, payments, cloud-native platforms and high-availability systems. Today, I focus on engineering AI-powered solutions that can move beyond proof of concept and meet real-world requirements for reliability, security, scalability and observability.
 
-Technology professional with 20+ years of experience,
-combining software engineering, distributed systems,
-cloud architecture, engineering leadership and artificial intelligence.
+I am particularly interested in how AI can improve both the software we build and the way engineering teams build it.
 
-My current focus is on designing and building AI-powered
-solutions that move beyond proof of concept.
+## Areas of expertise
 
-## Areas of Expertise
+- **AI Engineering:** LLM applications, AI agents, retrieval-augmented generation (RAG), evaluation and observability.
+- **Software Architecture:** Distributed systems, microservices, event-driven architecture and resilient APIs.
+- **Cloud & Platform Engineering:** Cloud-native systems, infrastructure as code, automation and operational excellence.
+- **Engineering Leadership:** Technical strategy, developer productivity, engineering practices and team development.
 
-- Generative AI & Agentic Systems
-- LLM Engineering & RAG
-- AI Architecture & Observability
-- Software Architecture & Distributed Systems
-- Cloud-Native Applications
-- Engineering Leadership & Developer Productivity
+## Technology stack
 
-## Technology Stack
+| Domain | Technologies |
+| --- | --- |
+| Languages | Python, Java, Kotlin, TypeScript |
+| AI & LLMs | LangChain, LangGraph, LangChain4j, Amazon Bedrock, Langfuse |
+| Backend | FastAPI, Spring Boot, REST APIs |
+| Cloud & Infrastructure | AWS, Docker, Kubernetes, Terraform, GitHub Actions |
+| Data & Messaging | PostgreSQL, Redis, Valkey, DynamoDB, Kafka, RabbitMQ |
 
-**Languages:** Python, Java, Kotlin, TypeScript
+## Featured projects
 
-**AI Engineering:** LangChain, LangGraph, LangChain4j,
-Amazon Bedrock, Langfuse
+| Project | Focus |
+| --- | --- |
+| [AI Specialist Skill Pack](https://github.com/renatoguarato/ai-specialist-skill-pack) | Reusable skills for AI coding agents, repository analysis, technical decisions and software delivery. |
+| [RAG Offline](https://github.com/renatoguarato/rag-offline) | Multi-tenant offline RAG application using Python, FastAPI, Ollama and ChromaDB. |
+| [LangChain4j Sample](https://github.com/renatoguarato/langchain4j-sample) | Generative AI and document-grounded chat using Java, Spring Boot, LangChain4j and pgvector. |
+| [Agent Skills](https://github.com/renatoguarato/skills) | AI-assisted repository health audits covering architecture, security, observability and engineering quality. |
+| [Analytics Agents](https://github.com/renatoguarato/analytics-agents) | Automated analytics collection and LLM-generated summaries delivered through Telegram. |
 
-**Backend:** FastAPI, Spring Boot, REST APIs, Microservices
+## Current focus
 
-**Cloud & Infrastructure:** AWS, Docker, Kubernetes, Terraform
+- Production-grade agentic systems and LLM evaluation.
+- AI-assisted software development and engineering governance.
+- Reliability, security and cost efficiency in AI architectures.
+- Financial systems and core banking architecture.
 
-**Data & Messaging:** PostgreSQL, Redis, Kafka, DynamoDB
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [AI Specialist Skill Pack](https://github.com/renatoguarato/ai-specialist-skill-pack) | Reusable skills for AI coding agents |
-| [RAG Offline](https://github.com/renatoguarato/rag-offline) | Offline multi-tenant RAG application |
-| [LangChain4j Sample](https://github.com/renatoguarato/langchain4j-sample) | Generative AI with Java and Spring Boot |
-| [Agent Skills](https://github.com/renatoguarato/skills) | AI-assisted repository analysis and engineering audits |
-
-## Currently Exploring
-
-- Production-grade AI agents
-- AI evaluation and observability
-- AI-assisted software development lifecycle
-- Financial systems and core banking architecture
